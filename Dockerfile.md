@@ -20,6 +20,17 @@ python -m SimpleHTTPServer
 # docker run -d -p 8000:8000 progit2-build-docker
 ```
 
+For amazon, like this:
+
+```Dockerfile
+FROM ubuntu:14.04
+
+RUN cd /etc/apt && \
+    sed -i 's/archive.ubuntu.com/ap-northeast-1.ec2.archive.ubuntu.com/g' sources.list
+
+...
+```
+
 Command
 
 ```Bash
