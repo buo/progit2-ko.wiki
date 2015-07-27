@@ -1,5 +1,7 @@
 Dockerfile
 
+CJK(Chinese Japanese Korean) 빌드는 https://github.com/asciidoctor/asciidoctor-pdf/issues/82 참고한다.
+
 ```Dockerfile
 FROM ubuntu:14.04
 MAINTAINER Seonghwan Lee <lethee@gmail.com>
